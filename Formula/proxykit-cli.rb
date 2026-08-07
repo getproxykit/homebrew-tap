@@ -8,22 +8,22 @@ class ProxykitCli < Formula
   on_macos do
     on_arm do
       url "https://release.proxykit.net/v1.0.0/cli/darwin-arm64/proxykit-cli-1.0.0-darwin-arm64.tar.gz"
-      sha256 "c933586c355161d5f96c716cff7715a2355080e40dfb1630c29731a1c6a6f472"
+      sha256 "939f1652dc3858f9cead280aa4991fd9d5f81af4a1166d2c0cb465e432a93520"
     end
     on_intel do
       url "https://release.proxykit.net/v1.0.0/cli/darwin-amd64/proxykit-cli-1.0.0-darwin-amd64.tar.gz"
-      sha256 "f9cb76436473772b3df0aed8353326b8080315c1b4178e93328482920ec74dd8"
+      sha256 "ccb494689cf52cce9d9ec4ca523c516b50067413c82cf44880342101b9cd0672"
     end
   end
 
   on_linux do
     on_arm do
       url "https://release.proxykit.net/v1.0.0/cli/linux-arm64/proxykit-cli-1.0.0-linux-arm64.tar.gz"
-      sha256 "1c2e114269d9d01ed49da580467c3fc75b7c2ffd28c20a3704978195e81abe6c"
+      sha256 "7d26f1d379702b1dfe9804f09d2f5a9a5e615e3c949a75557db5a47465098134"
     end
     on_intel do
       url "https://release.proxykit.net/v1.0.0/cli/linux-amd64/proxykit-cli-1.0.0-linux-amd64.tar.gz"
-      sha256 "8e50ba3f1e9e861b9989c7455a338c4110dcca4c2cb638b2feb0f9e8b62db4e7"
+      sha256 "c72a67569ab5c602f47a58af6c33780154527c9cb0d20d54a03827711d60da30"
     end
   end
 
