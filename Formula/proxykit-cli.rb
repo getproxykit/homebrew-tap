@@ -2,28 +2,28 @@
 class ProxykitCli < Formula
   desc "ProxyKit CLI and headless proxy engine (standalone, no desktop app)"
   homepage "https://proxykit.net"
-  version "1.0.0"
+  version "1.0.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://release.proxykit.net/v1.0.0/cli/darwin-arm64/proxykit-cli-1.0.0-darwin-arm64.tar.gz"
-      sha256 "c933586c355161d5f96c716cff7715a2355080e40dfb1630c29731a1c6a6f472"
+      url "https://release.proxykit.net/v1.0.1/cli/darwin-arm64/proxykit-cli-1.0.1-darwin-arm64.tar.gz"
+      sha256 "442dfa351ae351a5f4487e33efd37a3cb67b8ab730f3728e800a03e373be4bdd"
     end
     on_intel do
-      url "https://release.proxykit.net/v1.0.0/cli/darwin-amd64/proxykit-cli-1.0.0-darwin-amd64.tar.gz"
-      sha256 "f9cb76436473772b3df0aed8353326b8080315c1b4178e93328482920ec74dd8"
+      url "https://release.proxykit.net/v1.0.1/cli/darwin-amd64/proxykit-cli-1.0.1-darwin-amd64.tar.gz"
+      sha256 "21ed38f2fb1fde058c1de486bb6feaab81534262a32b9d154cc66471834b2324"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://release.proxykit.net/v1.0.0/cli/linux-arm64/proxykit-cli-1.0.0-linux-arm64.tar.gz"
-      sha256 "1c2e114269d9d01ed49da580467c3fc75b7c2ffd28c20a3704978195e81abe6c"
+      url "https://release.proxykit.net/v1.0.1/cli/linux-arm64/proxykit-cli-1.0.1-linux-arm64.tar.gz"
+      sha256 "c1c4d8407e44a5e0804eaf6a47f020904ebf9429ea87f7dfc2b76bd25dede134"
     end
     on_intel do
-      url "https://release.proxykit.net/v1.0.0/cli/linux-amd64/proxykit-cli-1.0.0-linux-amd64.tar.gz"
-      sha256 "8e50ba3f1e9e861b9989c7455a338c4110dcca4c2cb638b2feb0f9e8b62db4e7"
+      url "https://release.proxykit.net/v1.0.1/cli/linux-amd64/proxykit-cli-1.0.1-linux-amd64.tar.gz"
+      sha256 "a1c2a7d7b1f455642e0a372e02d9a064b883ddc6020046ac9c8a9e2c058e8d06"
     end
   end
 
@@ -40,6 +40,6 @@ class ProxykitCli < Formula
   end
 
   test do
-    assert_match "1.0.0", shell_output("#{bin}/proxykit version")
+    assert_match "1.0.1", shell_output("#{bin}/proxykit version")
   end
 end
