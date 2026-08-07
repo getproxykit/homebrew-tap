@@ -28,7 +28,7 @@ class ProxykitCli < Formula
   end
 
   def install
-    bin.install "bin/proxykit", "bin/proxy-engine"
+    bin.install "bin/proxykit", "bin/proxy-engine", "bin/proxykit-mcp"
   end
 
   def caveats
